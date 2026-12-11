@@ -1,0 +1,3 @@
+﻿# O feed é assinado byte a byte: nunca converter finais de linha.
+latest.json -text
+latest.json.sig -text
