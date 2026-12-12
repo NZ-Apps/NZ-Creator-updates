@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "main",
-  "version": "0.3.1",
-  "publishedAt": "2026-12-12T15:25:56.2583708\u002B00:00",
-  "installerUrl": "https://github.com/NZ-Apps/NZ-Creator-updates/releases/download/v0.3.1/NZ-Creator-0.3.1-setup.exe",
-  "sha256": "f07f03d30c0302ed1ead40899a53f5f6372a5f162938d36929110dead89aebcf",
-  "sizeBytes": 47383238,
+  "version": "0.4.0",
+  "publishedAt": "2026-12-12T17:11:45.3372702\u002B00:00",
+  "installerUrl": "https://github.com/NZ-Apps/NZ-Creator-updates/releases/download/v0.4.0/NZ-Creator-0.4.0-setup.exe",
+  "sha256": "9a720de913cbea51d47d5b7ad3ec1aa0c4a768bf74d8031fc862ca4f1fd7b7b8",
+  "sizeBytes": 47383912,
   "minOs": "10.0.22000",
-  "releaseNotesUrl": "https://github.com/NZ-Apps/NZ-Creator-updates/releases/tag/v0.3.1",
+  "releaseNotesUrl": "https://github.com/NZ-Apps/NZ-Creator-updates/releases/tag/v0.4.0",
   "mandatory": false
 }
